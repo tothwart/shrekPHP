@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    background-image: url(https://preview.redd.it/i-think-the-shrek-5-trailer-is-just-a-joke-from-dreamworks-v0-255a5xa3egpe1.jpeg?width=640&crop=smart&auto=webp&s=aa7c77cf59e8ab7f09e49bbf54ae4c9d37815a63);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    margin-top: 0px;
+}
+
+.topbar {
+    position: sticky;
+    text-decoration: none;
+    background-color: green;
+    border-bottom: solid;
+    border-color: black;
+    border-width: 2px;
+}
+
+.topbar a {
+    margin: 0;
+    text-decoration: none;
+    color: black;
+}
+
+.content {
+    margin: 10px;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 10px;
+    align-items: stretch;
+    justify-items: stretch;
+}
+
+.card {
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 20px;
+    padding: 20px;
+    background-image: radial-gradient(rgba(255,0,0,0), rgba(30, 255, 0, 0.377));
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
